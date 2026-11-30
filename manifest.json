@@ -1,0 +1,9 @@
+{
+  "name": "Riya & Babyy — Romantic Proposal",
+  "short_name": "Riya ♥ Babyy",
+  "description": "A romantic photo, letter and proposal surprise.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#060b0a",
+  "theme_color": "#060b0a"
+}
